@@ -1,0 +1,19 @@
+# Model files
+liar2-binary-model/
+liar2-6class-model/
+*.safetensors
+*.bin
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+dist/
+
+# Misc
+*.zip
+.DS_Store
